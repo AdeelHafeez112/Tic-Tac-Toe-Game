@@ -1,2 +1,16 @@
-# Tic-Tac-Toe-Game
-A simple Tic Tac Toe game built with Flutter that supports both local multiplayer and single-player modes. Challenge an AI bot with three difficulty levels: Easy, Medium, and Hard. Features a clean UI, smooth gameplay, and uses Provider for state management. Clone, run, and enjoy classic Tic Tac Toe on any device.
+# tic_tac_toe
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
